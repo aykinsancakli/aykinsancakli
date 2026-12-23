@@ -3,7 +3,7 @@
 
 🌍 Based in Istanbul, Turkey.
 
-I'm a product-minded developer interested in building modern web applications, creating digital products, and exploring the possibilities of AI-assisted development.
+I'm a product-minded developer building modern web applications and digital products with AI.
 
 ### 💻 Tech Stack
 
@@ -13,22 +13,11 @@ I'm a product-minded developer interested in building modern web applications, c
 
 [![Tools](https://skillicons.dev/icons?i=figma,vscode,git,github)](https://skillicons.dev)
 
-- Claude & Claude Code
-- ChatGPT
-- AI-assisted development
-- Rapid prototyping
-
 ### 🚀 Currently Building
 
 - Developing web applications and digital products.
 - Exploring AI-powered workflows and automation.
 - Turning ideas into functional products.
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true)
 
 ### 🌐 Connect With Me
 
