@@ -1,18 +1,35 @@
-Hi! My name is Aykın Sancaklı 😄
-========================================================================================================================================
 
-🌍  I am a Front-End Developer based in Istanbul, Turkey.
-<br/>
+# Hi, I'm Aykın Sancaklı! 👋
 
-### Skills
+🌍 Based in Istanbul, Turkey.
 
-[![My Skills](https://skillicons.dev/icons?i=html,css)](https://skillicons.dev) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![My Skills](https://skillicons.dev/icons?i=js,ts)](https://skillicons.dev) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![My Skills](https://skillicons.dev/icons?i=react,next)](https://skillicons.dev) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![My Skills](https://skillicons.dev/icons?i=tailwind,scss)](https://skillicons.dev) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![My Skills](https://skillicons.dev/icons?i=figma)](https://skillicons.dev)
-<br/>
+I'm a product-minded developer interested in building modern web applications, creating digital products, and exploring the possibilities of AI-assisted development.
 
-### Socials
+### 💻 Tech Stack
 
-<div id="badges">
-  <a href="https://www.linkedin.com/in/aykin-sancakli/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</div>
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind,scss)](https://skillicons.dev)
+
+### 🤖 AI & Development Tools
+
+[![Tools](https://skillicons.dev/icons?i=figma,vscode,git,github)](https://skillicons.dev)
+
+- Claude & Claude Code
+- ChatGPT
+- AI-assisted development
+- Rapid prototyping
+
+### 🚀 Currently Building
+
+- Developing web applications and digital products.
+- Exploring AI-powered workflows and automation.
+- Turning ideas into functional products.
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true)
+
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aykin-sancakli/)
